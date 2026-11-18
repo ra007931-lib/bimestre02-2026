@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho 03 - Formulário de Cadastro</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container my-4">
+        <div class="caixa-formulario">
+            <form id="formCadastro" class="row g-3" novalidate>
+
+                <div class="col-md-6">
+                    <label for="nomeFantasia" class="form-label">Nome Fantasia ou primeiro nome</label>
+                    <input type="text" class="form-control" id="nomeFantasia" name="nomeFantasia" required>
+                    <div class="invalid-feedback">Informe o nome.</div>
+                </div>
+                <fieldset class="col-md-6">
+                    <legend class="form-label mb-1">Pessoa</legend>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="pessoa" id="pessoaFisica" value="Física" required>
+                        <label class="form-check-label" for="pessoaFisica">Física</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="pessoa" id="pessoaJuridica" value="Jurídica" required>
+                        <label class="form-check-label" for="pessoaJuridica">Jurídica</label>
+                    </div>
+                </fieldset>
+
+                <div class="col-md-8">
+                    <label for="razao" class="form-label">Razão</label>
+                    <input type="text" class="form-control" id="razao" name="razao" required>
+                    <div class="invalid-feedback">Informe a razão.</div>
+                </div>
+                <div class="col-md-4"></div>
+
+                <div class="col-md-4">
+                    <label for="cnpj" class="form-label">CNPJ</label>
+                    <input type="text" class="form-control" id="cnpj" name="cnpj" placeholder="00.000.000/0000-00" inputmode="numeric" maxlength="18" required>
+                    <div class="invalid-feedback">Informe o CNPJ.</div>
+                </div>
+                <div class="col-md-8"></div>
+
+
+                <div class="col-md-8">
+                    <label for="endereco" class="form-label">Endereço</label>
+                    <input type="text" class="form-control" id="endereco" name="endereco" required>
+                    <div class="invalid-feedback">Informe o endereço.</div>
+                </div>
+                <div class="col-md-4">
+                    <label for="bairro" class="form-label">Bairro</label>
+                    <input type="text" class="form-control" id="bairro" name="bairro" required>
+                    <div class="invalid-feedback">Informe o bairro.</div>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="cidade" class="form-label">Cidade</label>
+                    <input type="text" class="form-control" id="cidade" name="cidade" required>
+                    <div class="invalid-feedback">Informe a cidade.</div>
+                </div>
+                <div class="col-md-3">
+                    <label for="estado" class="form-label">Estado</label>
+                    <select class="form-select" id="estado" name="estado" required>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG" selected>Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="cep" class="form-label">CEP</label>
+                    <input type="text" class="form-control" id="cep" name="cep" placeholder="00000-000" inputmode="numeric" maxlength="9" required>
+                    <div class="invalid-feedback">Informe o CEP.</div>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="telefone" class="form-label">Telefone</label>
+                    <input type="tel" class="form-control" id="telefone" name="telefone" inputmode="numeric" maxlength="15">
+                </div>
+                <div class="col-md-4">
+                    <label for="celular" class="form-label">Celular</label>
+                    <input type="tel" class="form-control" id="celular" name="celular" inputmode="numeric" maxlength="15">
+                </div>
+                <div class="col-md-4">
+                    <label for="fax" class="form-label">Fax</label>
+                    <input type="tel" class="form-control" id="fax" name="fax" inputmode="numeric" maxlength="15">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="contato" class="form-label">Contato</label>
+                    <input type="text" class="form-control" id="contato" name="contato">
+                </div>
+                <div class="col-md-6">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                    <div class="invalid-feedback">Informe um e-mail válido.</div>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="receberEmails" name="receberEmails" checked>
+                        <label class="form-check-label" for="receberEmails">Receber e-mails de aviso sobre novas licitações</label>
+                    </div>
+                </div>
+
+                <fieldset class="col-12">
+                    <legend class="form-label mb-1">Tipo de empresa</legend>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="tipoEmpresa" id="microEmpresa" value="Micro empresas / Empresas de pequeno porte" required>
+                        <label class="form-check-label" for="microEmpresa">MICRO EMPRESAS / EMPRESAS DE PEQUENO PORTE</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="tipoEmpresa" id="demaisEmpresas" value="Demais formas de constituição" required>
+                        <label class="form-check-label" for="demaisEmpresas">DEMAIS FORMAS DE CONSTITUIÇÃO</label>
+                    </div>
+                </fieldset>
+
+                <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-primary">Salvar cadastro</button>
+                </div>
+                <div class="col-12">
+                    <div id="mensagem" class="alert alert-success d-none" role="status" aria-live="polite"></div>
+                    <p class="aviso mb-0">ATENÇÃO: Este cadastro não substitui o cadastro de fornecedores do município de São Sebastião do Paraíso</p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
